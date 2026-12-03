@@ -22,39 +22,9 @@ Partial Class frmSplash
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        components = New ComponentModel.Container()
-        tmrdots = New Timer(components)
-        lblLoading = New Label()
-        SuspendLayout()
-        ' 
-        ' tmrdots
-        ' 
-        tmrdots.Interval = 60
-        ' 
-        ' lblLoading
-        ' 
-        lblLoading.AutoSize = True
-        lblLoading.Location = New Point(165, 26)
-        lblLoading.Name = "lblLoading"
-        lblLoading.Size = New Size(76, 25)
-        lblLoading.TabIndex = 0
-        lblLoading.Text = "Loading"
-        ' 
-        ' frmSplash
-        ' 
-        AutoScaleDimensions = New SizeF(10F, 25F)
-        AutoScaleMode = AutoScaleMode.Font
-        BackColor = SystemColors.Control
-        ClientSize = New Size(600, 350)
-        Controls.Add(lblLoading)
-        FormBorderStyle = FormBorderStyle.None
-        Name = "frmSplash"
-        StartPosition = FormStartPosition.CenterScreen
-        Text = "frmSplash"
-        ResumeLayout(False)
-        PerformLayout()
+        components = New System.ComponentModel.Container
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Text = "frmSplash"
     End Sub
-
-    Friend WithEvents tmrdots As Timer
-    Friend WithEvents lblLoading As Label
 End Class

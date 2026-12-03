@@ -27,4 +27,5 @@ Partial Class frmMain
         Me.ClientSize = New System.Drawing.Size(800, 450)
         Me.Text = "frmMain"
     End Sub
+
 End Class

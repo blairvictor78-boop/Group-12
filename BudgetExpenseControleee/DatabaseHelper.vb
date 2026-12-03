@@ -1,5 +1,4 @@
-﻿Imports dotenv.net
-Imports MySql.Data.MySqlClient
+﻿Imports MySql.Data.MySqlClient
 
 Public Class DatabaseHelper
 
@@ -7,7 +6,7 @@ Public Class DatabaseHelper
 
     Private Shared Sub EnsureEnvLoaded()
         If envLoaded Then Return
-        DotEnv.Load(New DotEnvOptions(probeForEnv:=True, probeLevelsToSearch:=6))
+        dotenv.net.DotEnv.Load(New dotenv.net.DotEnvOptions(probeForEnv:=True, probeLevelsToSearch:=6))
         envLoaded = True
     End Sub
 
