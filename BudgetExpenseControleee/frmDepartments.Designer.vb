@@ -56,7 +56,7 @@ Partial Class frmDepartments
         dgvDepartments.MultiSelect = False
         dgvDepartments.Name = "dgvDepartments"
         dgvDepartments.RowHeadersVisible = False
-        dgvDepartments.SelectionMode = DataGridViewSelectionMode.FullColumnSelect
+        dgvDepartments.SelectionMode = DataGridViewSelectionMode.FullRowSelect
         dgvDepartments.Size = New Size(322, 234)
         dgvDepartments.TabIndex = 1
         ' 
